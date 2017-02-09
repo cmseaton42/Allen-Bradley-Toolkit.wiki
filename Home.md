@@ -10,7 +10,7 @@
 
 ### **Table of Contents** ###
 
-* **API Overview**
+* **API Reference**
     * 
 * **Command Line Tools**
 
