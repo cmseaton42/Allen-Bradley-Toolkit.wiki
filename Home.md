@@ -13,8 +13,6 @@
 
 * **API Reference**
     * 
-* **Command Line Tools**
-    * [Push Button Routine Builder](https://github.com/cmseaton42/Allen-Bradley-Toolkit/wiki/PB-Routine-Builder)
 
 ### **How do I get set up?** ###
 
