@@ -12,7 +12,7 @@
 ### **Table of Contents** ###
 
 * **API Reference**
-    * 
+    * To be Completed
 
 ### **How do I get set up?** ###
 
